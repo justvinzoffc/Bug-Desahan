@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Vinzz Infictus</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      background-color: #0c0c1d;
+      font-family: 'Orbitron', sans-serif;
+      color: white;
+      text-align: center;
+    }
+
+    .container {
+      margin: 40px auto;
+      padding: 20px;
+      width: 90%;
+      max-width: 400px;
+      background: #111933;
+      border-radius: 20px;
+      box-shadow: 0 0 20px #00f2ff55;
+    }
+
+    .logo {
+      border-radius: 100%;
+      width: 100px;
+      height: 100px;
+      margin-bottom: 10px;
+      border: 3px solid #00f2ff;
+    }
+
+    .username {
+      font-size: 24px;
+      font-weight: bold;
+      color: white;
+    }
+
+    .status {
+      color: #00f2ff;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .title {
+      font-size: 20px;
+      color: #00f2ff;
+      margin: 10px 0;
+    }
+
+    .input, select {
+      width: 100%;
+      padding: 12px;
+      border-radius: 12px;
+      margin: 10px 0;
+      background: #1c2541;
+      color: white;
+      border: none;
+      font-size: 16px;
+      outline: none;
+    }
+
+    .btn {
+      width: 100%;
+      padding: 14px;
+      background: #00f2ff;
+      color: #000;
+      border: none;
+      border-radius: 12px;
+      font-size: 18px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    .btn:hover {
+      background: #0ef;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <img src="https://files.catbox.moe/pw70qb.jpg" alt="Logo" class="logo">
+    <div class="username">Vinzz-444</div>
+    <div class="status">🟢 System Connected</div>
+
+    <div class="title">👤 Vinzz-Invictus</div>
+
+    <input type="text" class="input" placeholder="Target: 628xxxxx">
+
+    <label for="bug">Select Bug Type:</label>
+    <select id="bug" class="input">
+      <option>☠️ Forclose iOS</option>
+      <option>🙈 Forclose Andro</option>
+      <option>💣 Blank Crash</option>
+      <option>⏱️ Delay Hard</option>
+      <option>⚙️ Crash Brutal</option>
+    </select>
+
+    <button class="btn" onclick="kirimBug()">KIRIM BUG</button>
+
+    <audio id="bugSound" src="https://files.catbox.moe/ilsmpu.mp3" preload="auto"></audio>
+  </div>
+
+  <script>
+    function kirimBug() {
+      const audio = document.getElementById("bugSound");
+      audio.volume = 1.0;
+      audio.play().catch(() => {
+        alert("Bug Not Send, Please Click Await");
+      });
+      alert("Bug terkirim ke target!!");
+    }
+  </script>
+
+</body>
+</html>
